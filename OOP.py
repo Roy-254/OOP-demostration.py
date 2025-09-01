@@ -1,3 +1,4 @@
+#1.Class design
 class Superhero:
     """Base Superhero class with encapsulation"""
     
@@ -26,8 +27,18 @@ class FlyingHero(Superhero):
     def fly(self):
         return f"{self.name} flies at {self.altitude} feet!"
 
+# OUTPUT
 
-#POLYMORPHISM
+# ASSIGNMENT 1: CLASS DESIGN
+# ------------------------------
+# I am Superman with Flight power!
+# Superman uses Flight!
+# Strength: 90
+# I am Batman with Gadgets power!
+# Batman flies at 500 feet!
+
+
+#2. POLYMORPHISM
 
 class Animal:
     """Base class for polymorphism demo"""
@@ -89,3 +100,11 @@ if __name__ == "__main__":
     # Polymorphism using a for loop
     for animal in animals:
         print(animal.move()) 
+
+# OUTPUT
+# ASSIGNMENT 2: POLYMORPHISM
+# -----------------------------
+# Buddy runs on four legs!
+# Eagle flies in the sky!
+# Nemo swims in water!
+# Python slithers on the ground!
